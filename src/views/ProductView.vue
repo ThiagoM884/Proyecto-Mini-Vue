@@ -3,7 +3,7 @@
 
 
 <template>
-    <h1>Product View</h1>
+    <h2>Productos</h2>
 </template>
 
 <style scoped>

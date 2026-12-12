@@ -1,11 +1,28 @@
 <script setup>
-  import Header from '@/components/Header.vue';
+  import Sidebar from '@/components/Sidebar.vue';
+  import {ref} from 'vue';
+
+  const sidebarOpen = ref(false);
 </script>
 
 <template>
-  <Header/>
-  <p>Current path: {{$route.fullPath}}</p>
-  <RouterView/>
+    <Sidebar/>
+   <!-- <RouterView/> -->
+    <main class="main-content">
+      <RouterView/>
+
+    </main>
 </template>
 
-<style scoped></style>
+<style scoped>
+  .main-content {
+    margin-left: 200px;
+    padding: 20px;
+  }
+
+  @media (width<=576px) {
+    .main-content {
+      margin-left: 60px;
+    }
+  }
+</style>
