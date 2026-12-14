@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <h2>Usuarios</h2>
+    <h2>Profesionales</h2>
 </template>
 
 

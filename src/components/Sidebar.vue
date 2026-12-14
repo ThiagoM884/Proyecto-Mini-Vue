@@ -17,18 +17,18 @@
                 <span class="description">Home</span>
             </RouterLink>
             
-            <RouterLink to="/productos" class="nav-link">
+            <RouterLink to="/expedientes" class="nav-link">
                 <span class="icon">
                     <i class="bi bi-box"></i>
                 </span>
-                <span class="description">Productos</span>
+                <span class="description">Expedientes</span>
             </RouterLink>
 
-            <RouterLink to="/usuarios" class="nav-link">
+            <RouterLink to="/profesionales" class="nav-link">
                 <span class="icon">
                     <i class="bi bi-people"></i>
                 </span>
-                <span class="description">Usuarios</span>
+                <span class="description">Profesionales</span>
             </RouterLink>
         </nav>
 
@@ -75,7 +75,7 @@
     color: white;
 }
 
-@media (width<=576px) {
+@media (width<=768px) {
     .sidebar {
         width: 60px;
 

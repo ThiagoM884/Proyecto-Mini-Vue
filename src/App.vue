@@ -12,6 +12,7 @@
       <RouterView/>
 
     </main>
+
 </template>
 
 <style scoped>
@@ -20,7 +21,7 @@
     padding: 20px;
   }
 
-  @media (width<=576px) {
+  @media (width<=768px) {
     .main-content {
       margin-left: 60px;
     }
